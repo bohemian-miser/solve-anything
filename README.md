@@ -18,6 +18,8 @@ Click **"Use this template"** (or clone with `git remote add upstream` so you ca
   - **Live Frontier Dashboard (`dashboard.yml`):** Auto-publishes an interactive dark-mode Frontier DAG + machine-readable `frontier.json` to GitHub Pages on every merge.
   - **5 Adversarial Review Rubrics (`review/`):** Parallel multi-agent review gates (`correctness`, `nontriviality`, `barrier-check`, `proof-quality`, `quality-pass` `Q1`–`Q5`) + sandboxed self-hosted reviewer/worker blueprint (`docs/SELF_HOSTED_AGENT.md`).
 
+- **Built for drive-by agents:** never redo outside work (`frontier/PRIOR_WORK.toml`, `scripts/vet_external.py`), self-contained task prompts for any chat model (`scripts/frontier.py packet`), explore/exploit shares across directions (`frontier/DIRECTIONS.toml`), and a `Friction:` feedback loop on every PR. See `AGENTS.md` section 0.
+
 ---
 
 ## Launch a New Conjecture in 60 Seconds
