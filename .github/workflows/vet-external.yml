@@ -12,12 +12,8 @@ on:
         description: "Commit to check"
         required: true
       root:
-        description: "What to lake build: a module or a Lake library name"
+        description: "Top-level Lean module to build and audit"
         required: true
-      decl:
-        description: "Optional: one fully qualified declaration whose axioms to print"
-        required: false
-        default: ""
 
 permissions:
   contents: read
@@ -38,12 +34,8 @@ jobs:
           URL: ${{ inputs.url }}
           REV: ${{ inputs.rev }}
           ROOT: ${{ inputs.root }}
-          DECL: ${{ inputs.decl }}
-        run: |
-          python3 scripts/vet_external.py "$URL" --rev "$REV" --root "$ROOT" --build \
-            ${DECL:+--decl "$DECL"} | tee vet.json
+        run: python3 scripts/vet_external.py "$URL" --rev "$REV" --root "$ROOT" --build | tee vet.json
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
           name: vet-report
           path: vet.json
