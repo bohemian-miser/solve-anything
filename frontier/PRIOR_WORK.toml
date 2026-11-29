@@ -7,6 +7,7 @@
 # status, in order:
 #   UNCHECKED          found, not looked at
 #   SCANNED            `scripts/vet_external.py` scan: no sorry/axiom/native_decide in sources
+#   UPSTREAM_CI        its own CI builds it and audits axioms; we have not rebuilt it
 #   BUILDS_AUDITED     `vet_external.py --build` (vet-external workflow): builds, standard axioms
 #   STATEMENT_MATCHED  a reviewer checked the outside statement says what we need
 #   IMPORTED           a bridge theorem in our library uses it (`bridge` names it)

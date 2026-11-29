@@ -1,6 +1,9 @@
 # Frontier Research DAG (`solve-anything` template)
 # States: PROVED | OPEN_SUBGOAL | IN_PROGRESS | REFUTED | BARRIER_BLOCKED
 # Tracks: Core | Known | Prove | Disprove | Search
+# Optional node fields: direction, kind, size, priority, goal, statement, hint (an untested
+# suggestion, shown as such), context, lean_file, lean_decl, result, board, prior_work,
+# prior_work_checked, owner_only (needs a maintainer, e.g. a frozen-file change; `next` skips it).
 
 [meta]
 schema = "solve-anything-frontier/v1"
