@@ -10,6 +10,7 @@
 #   BUILDS_AUDITED     `vet_external.py --build` (vet-external workflow): builds, standard axioms
 #   STATEMENT_MATCHED  a reviewer checked the outside statement says what we need
 #   IMPORTED           a bridge theorem in our library uses it (`bridge` names it)
+#   PORTED             rewritten in our library (for example from Mathlib to core); `bridge` names it
 #   CITED              not formal; used as a stated hypothesis with this citation
 #   REJECTED           wrong, unsound or not what it claims (say why in `notes`)
 #
@@ -21,6 +22,8 @@
 # rev = "<commit sha>"
 # kind = "lean"            # lean | paper | computation | other
 # claims = "What it says it proves, in one line"
+# quote = "The exact statement, copied from the source, so task prompts can include it"
+# importable = "yes"     # yes | no | needs-mathlib | unknown
 # status = "UNCHECKED"
 # checked = "2026-01-01: who checked what"
 # notes = ""
